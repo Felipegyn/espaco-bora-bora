@@ -1,0 +1,16 @@
+{
+  "name": "Espaço Bora Bora",
+  "short_name": "Bora Bora",
+  "lang": "pt-BR",
+  "start_url": "index.html",
+  "display": "browser",
+  "background_color": "#F8F0E3",
+  "theme_color": "#F8F0E3",
+  "icons": [
+    {
+      "src": "assets/brand/icone-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
