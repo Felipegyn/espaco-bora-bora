@@ -69,6 +69,20 @@ window.SITE_CONFIG = {
     ga4: '' // ex.: 'G-XXXXXXXXXX'
   },
 
+  /*
+   * VERIFICAÇÃO DE PROPRIEDADE nos buscadores (não carrega script nem cookie).
+   * Preencha com: node verificacao-buscadores.mjs --google=CÓDIGO (em _ferramentas/).
+   * google: conteúdo da "Tag HTML" do Google Search Console (vai só na página inicial).
+   * googleArquivo: nome do "Arquivo HTML" (ex.: 'google1a2b3c4d5e6f7a8b.html'), se preferir esse método.
+   * bing: código "msvalidate.01" do Bing Webmaster Tools (opcional; o Bing também importa do Search Console).
+   * Não apague depois de verificado: sem o código, o buscador retira a verificação.
+   */
+  buscadores: {
+    google: '',
+    googleArquivo: '',
+    bing: ''
+  },
+
   // Crédito do desenvolvedor (não é contato do espaço)
   nexo: {
     nome: 'NEXO BY TECH',
