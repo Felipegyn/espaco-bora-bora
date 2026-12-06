@@ -18,6 +18,11 @@ window.SITE_CONFIG = {
   ambiente: 'producao',
   // Domínio definitivo, sem barra no final. Ex.: 'https://www.espacoborabora.com.br'
   dominio: 'https://www.xn--boraboraespao-tgb.com.br', // www.boraboraespaço.com.br (registrado no NIC.br em 06/12/2026)
+  // Decisão da Direção (06/12/2026, P-24, opção A): o principal passará a ser 'https://www.boraboraespaco.com.br'
+  // quando o titular registrar o domínio sem ç. A troca é feita por _ferramentas/trocar-dominio-principal.mjs.
+
+  // Imagem da prévia do link (WhatsApp/redes), gerada por og-imagem.mjs. Mudar o nome a cada nova versão da peça.
+  imagemCompartilhamento: 'og-espaco-bora-bora-v2.jpg',
 
   // ÚNICO contato do Espaço Bora Bora — validado pela Direção em 06/12/2026 (P-01 resolvida).
   whatsapp: '5581985682613',
